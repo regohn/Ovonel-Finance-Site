@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Upload Portal</title>
+    <style>
+        :root {
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-color: #2c3e50;
+            --accent-color: #3498db;
+            --hover-shadow: oklch(0.2 0.05 240 / 0.15);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #1a252f;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #7f8c8d;
+        }
+
+        .portal-container {
+            display: flex;
+            gap: 30px;
+            max-width: 1000px;
+            width: 100%;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .portal-card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px oklch(0 0 0 / 0.05);
+            flex: 1;
+            min-width: 300px;
+            max-width: 450px;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .portal-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px var(--hover-shadow);
+        }
+
+        .image-container {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+            background-color: #e0e0e0;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .portal-card:hover .image-container img {
+            transform: scale(1.05);
+        }
+
+        .card-content {
+            padding: 25px;
+            text-align: center;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .card-content h2 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            color: #2c3e50;
+        }
+
+        .card-content p {
+            font-size: 1rem;
+            color: #7f8c8d;
+            line-height: 1.5;
+        }
+
+        .badge {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 16px;
+            background-color: var(--accent-color);
+            color: white;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: background-color 0.2s;
+        }
+
+        .portal-card:hover .badge {
+            background-color: #2980b9;
+        }
+
+        @media (max-width: 768px) {
+            .portal-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .portal-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Document Management Portal</h1>
+        <p>Select a tool below to begin uploading your financial documents.</p>
+    </header>
+
+    <main class="portal-container">
+        
+        <!-- Invoice Uploader Card -->
+        <a href="https://script.google.com/macros/s/AKfycbxtML-VWrimbQfofj4SythNhHUgfjc4WM_jAlB4H5DTQs9FC-HQ_UfZU2fdj3ZDjDur-g/exec" class="portal-card" target="_blank" rel="noopener noreferrer">
+            <div class="image-container">
+                <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=600&auto=format&fit=crop" alt="Invoices and Billing">
+            </div>
+            <div class="card-content">
+                <h2>Billing & Invoice Uploader</h2>
+                <p>Submit client invoices, vendor bills, and official billing statements securely to the system.</p>
+                <div><span class="badge">Open Tool</span></div>
+            </div>
+        </a>
+
+        <!-- Receipt Uploader Card (FIXED IMAGE LINK) -->
+        <a href="https://script.google.com/macros/s/AKfycbwkP2HWadzWwoSbyCH1xJw_glEwLBct-ILyWRaE1b7d5Duln_VWcy_K7AIAeaMUmGJeJg/exec" class="portal-card" target="_blank" rel="noopener noreferrer">
+            <div class="image-container">
+                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=600&auto=format&fit=crop" alt="Receipts and Expenses">
+            </div>
+            <div class="card-content">
+                <h2>Receipt Uploader</h2>
+                <p>Upload retail receipts, travel expenses, and daily transaction vouchers for reimbursement.</p>
+                <div><span class="badge">Open Tool</span></div>
+            </div>
+        </a>
+
+    </main>
+
+</body>
+</html>
